@@ -1,0 +1,87 @@
+
+:root {--case-mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Consolas,monospace}
+#receipts {padding-bottom:clamp(20px,3vw,40px)}
+#flight-record {position:relative; padding:clamp(22px,3vw,48px) 0 clamp(34px,5vw,72px)}
+#flight-record h2 {margin-bottom:1.55rem}
+#flight-record::before {content:""; position:absolute; left:0; right:6%; top:var(--career-track-line,127px); height:1px; background:#3dffa247; pointer-events:none}
+#flight-record .career-scroller {position:relative;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#3d6551 #101713;padding-bottom:.55rem}
+#flight-record .career-track {display:grid;grid-template-columns:repeat(5,minmax(168px,1fr));width:100%;min-width:840px;gap:0;overflow:visible;align-items:start;padding:0 1px 2px;position:relative}
+#flight-record .career-track::before {content:"";position:absolute;left:0;right:0;top:9px;height:1px;background:#3dffa26b}
+#flight-record .career-track details {position:relative;min-width:0;padding:0 .85rem 0 0;background:transparent;border:0}
+#flight-record summary {list-style:none;display:flex;flex-direction:column;align-items:flex-start;gap:.38rem;min-height:7.2rem;padding:1.8rem .25rem .65rem 0;cursor:pointer;color:#f0f4f2}
+#flight-record summary::-webkit-details-marker {display:none}
+#flight-record summary::before {content:"";position:absolute;top:4px;left:2px;width:10px;height:10px;border-radius:50%;border:1px solid #8eb19c;background:#0e1711}
+#flight-record details[open] summary::before {background:#3dffa2;outline:1px solid #3dffa266;outline-offset:2px}
+#flight-record summary:hover strong, #flight-record summary:focus-visible strong {color:#3dffa2}
+#flight-record .career-company {font:500 .76rem/1.35 var(--case-mono);color:#b8c0cc}
+#flight-record summary strong {font:600 clamp(1rem,1.45vw,1.19rem)/1.15 Inter,system-ui,sans-serif;letter-spacing:-.018em}
+#flight-record .career-date {color:#b8c0cc;font-size:.73rem;letter-spacing:0;text-transform:none}
+#flight-record .recent-role-badge {order:3; margin:0; background:#153024; color:#7affb9}
+#flight-record ul {list-style:none;margin:.2rem 0 0;padding:0 .3rem 0 0}
+#flight-record li {position:relative;padding-left:.75rem;font-size:.91rem;line-height:1.45;color:#bec6ca}
+#flight-record li + li {margin-top:.55rem}
+#flight-record li::before {content:"";position:absolute;left:0;top:.57em;width:4px;height:4px;background:#3dffa2}
+#flight-record summary:focus-visible {outline:2px solid #3dffa2;outline-offset:-2px}
+#logList .mission-patch {float:right;width:clamp(46px,7vw,84px);height:auto;margin:0 0 .4rem .9rem;stroke:#3dffa2;color:#3dffa2}
+#logList .mission-patch .patch-fill {fill:#3dffa2}
+#logList .log-grid {clear:both}
+#implementation-case .evidence-marker {display:block;margin-top:.4rem}
+#implementation-case .resume-manifest {padding:0;border-radius:5px;box-shadow:none;margin:1.3rem 0 0;overflow:visible}
+#implementation-case .manifest-head {position:static;background:none;backdrop-filter:none}
+#implementation-case .manifest-head h4 {font:600 clamp(1.25rem,2vw,1.7rem)/1.1 Inter,system-ui,sans-serif;letter-spacing:-.035em;color:#f0f4f3;margin:0;text-transform:none}
+#implementation-case .manifest-head .mission-eyebrow {font:500 .72rem/1.5 var(--case-mono);letter-spacing:.11em;color:#3dffa2;margin:0 0 .35rem}
+#implementation-case .mission-demo-tag {font:400 .72rem/1.4 var(--case-mono);color:#b8c0cc}
+#implementation-case .resume-manifest .mf-footer[hidden], #implementation-case .resume-manifest button[hidden] {display:none}
+#implementation-case .mf-key,#implementation-case .mf-footer button {font-family:var(--case-mono)}
+#implementation-case .mf-dot {margin:0;vertical-align:middle}
+#receipts .receipt .count-ink {display:inline;margin:0;color:inherit;font:inherit}
+#receipts .receipt .count-original {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+#receipts .receipt .count-settled {animation:case-readout .35s ease-out}
+@keyframes case-readout {from {color:#d3ffe9}}
+@media(max-width:700px){
+  #flight-record .career-track {grid-template-columns:repeat(5,minmax(200px,1fr));min-width:1000px}
+  #flight-record .career-scroller {scroll-padding-inline:3px}
+  #implementation-case .manifest-scroll {overflow-x:auto}
+  #implementation-case .resume-manifest th:first-child {position:sticky;left:0;z-index:1;background:#101715}
+}
+@media(prefers-reduced-motion:reduce){#receipts .receipt .count-settled{animation:none}}
+.resume-manifest {min-width:0;border:1px solid #35453e;background:#0e1217;color:#f0f4f3}
+.manifest-head {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding:18px clamp(12px,2vw,24px);border-bottom:1px solid #30373b}
+.resume-manifest h4 {font-size:clamp(1.3rem,2.6vw,2rem);margin:0}
+.manifest-head .mission-eyebrow {margin-bottom:5px}
+.mission-demo-tag {font-size:.72rem;line-height:1.4;color:#b8c0cc;border:1px solid #38423d;border-radius:20px;padding:4px 9px}
+.manifest-scroll {overflow:auto;scrollbar-width:thin;scrollbar-color:#435b4f transparent}
+.resume-manifest table {width:100%;min-width:525px;border-collapse:collapse;table-layout:fixed;color:#b8c0cc;font-family:var(--case-mono);font-variant-numeric:tabular-nums}
+.resume-manifest th,.resume-manifest td {height:28px;box-sizing:border-box;font-weight:400;text-align:center;padding:3px 6px;border-bottom:1px solid #262c30;border-right:1px solid #20282a;line-height:1.25;font-size:.78rem;vertical-align:middle}
+.resume-manifest thead th {color:#f0f4f3;font-size:.75rem;background:#141b1c;letter-spacing:.02em}
+.resume-manifest th:first-child {width:21%;text-align:left;padding-left:clamp(12px,2vw,24px)}
+.resume-manifest td:last-child,.resume-manifest th:last-child {border-right:0}
+.resume-manifest tbody tr:nth-child(even) {background:#ffffff02}
+.resume-manifest tbody tr:hover {background:#3dffa209}
+.mf-dot {display:inline-block;vertical-align:middle;width:9px;height:9px}
+.mf-green {border-radius:50%;background:#3dffa2}
+.mf-amber {transform:rotate(45deg);background:#ffb020;width:8px;height:8px}
+.mf-red {background:#ff5a5f}
+.mf-sr {position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.resume-manifest .mf-footer {position:static;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;min-height:50px;background:transparent;width:auto;border:0;margin:0;padding:8px clamp(12px,2vw,24px)}
+.mf-key {display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:.75rem;color:#b8c0cc}
+.mf-key span {display:inline-flex;align-items:center;gap:6px}
+.resume-manifest .mf-footer button {color:#f0f4f3;background:transparent;border:1px solid #45524a;border-radius:4px;min-height:35px;padding:6px 11px;font-size:.77rem}
+.resume-manifest .mf-footer button:hover {border-color:#3dffa2}
+.audit-snapshot,.engagement-plan{border:1px solid #354139;background:#101712;border-radius:6px;margin:20px 0;padding:clamp(16px,2.5vw,28px);color:#edf3ed}
+.audit-snapshot{max-width:48rem}
+.audit-snapshot figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:650}
+.audit-snapshot figcaption span{font: .81rem/1.4 ui-monospace,monospace;color:#b7c9ba}
+.audit-number{color:#80efac;font-size:clamp(36px,6vw,62px);font-weight:650;line-height:1.3}
+.audit-number small{color:#d3ddd5;font: 1rem/1.4 system-ui,sans-serif}
+.audit-track{height:12px;border-radius:3px;background:repeating-linear-gradient(-45deg,#27372e 0 4px,#38473e 4px 6px);overflow:hidden}
+.audit-track i{display:block;width:52.48227%;height:100%;background:#67e49a}
+.audit-snapshot p,.engagement-plan p{color:#c6d3c9;margin-bottom:0}
+.engagement-plan summary{cursor:pointer;font-weight:600;line-height:1.5}
+.engagement-plan ol{padding-inline-start:1.5rem}
+#transition-framework{scroll-margin-top:6rem}
+.evidence-open{font-size:.88rem;color:#adbbb1;margin-top:.6rem}
+.evidence-open summary{cursor:pointer}
+.audit-snapshot{scroll-margin-top:6rem}
+/* Keep absolutely positioned table descriptions inside the horizontal scrollport. */
+.resume-manifest .manifest-scroll{position:relative}

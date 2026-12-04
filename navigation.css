@@ -1,0 +1,44 @@
+#nav nav {align-items:center; gap:clamp(12px,1.8vw,24px)}
+#nav .brand, #nav #clock, #nav #openPalette {white-space:nowrap; flex:none}
+#nav .navlinks {align-items:center; gap:clamp(14px,1.7vw,24px)}
+#nav .navlinks a {display:inline-flex; align-items:center; min-height:40px; white-space:nowrap}
+#nav .navlinks a:hover, #nav .navlinks a:focus-visible {color:var(--accent,#3dffa2)}
+#nav #openPalette {min-height:36px; display:inline-flex; align-items:center; gap:.4em; border-color:#39433f}
+#nav #openPalette kbd {font:inherit; font-size:.78em; color:#b8c0cc; border:1px solid #54625b; padding:0 .26em; border-radius:2px}
+.portfolio-menu {display:none}
+#nav.off:focus-within {transform:none}
+#nav.menu-expanded {transform:none}
+#pm-craft, #flight-record, #toolkit, #logs, #contact, #interfaces {scroll-margin-top:7.5rem}
+.flight summary .recent-role-badge {display:block; width:max-content; max-width:100%; margin:0 0 .4rem; padding:.18rem .45rem; color:#3dffa2; background:#132c20; border:1px solid #395746; border-radius:3px; font:600 .75rem/1.25 ui-monospace,monospace; letter-spacing:.04em}
+.flight summary .current-role-title {font:inherit}
+.palette-extras {border-top:1px solid #33413c; padding-top:.35rem}
+@media (max-width:990px) {
+  #nav nav {position:relative; justify-content:flex-end; align-items:center; gap:12px; padding-block:9px}
+  #nav .brand {margin-right:auto}
+  #nav .navlinks {display:none!important}
+  .portfolio-menu {display:block}
+  .portfolio-menu summary {min-width:74px; min-height:40px; display:inline-flex; align-items:center; justify-content:center; gap:9px; padding:6px 10px; border:1px solid #49564e; border-radius:4px; background:#151c19; color:#f5f7f8; font:500 .875rem/1.2 Inter,system-ui,sans-serif; cursor:pointer; list-style:none}
+  .portfolio-menu summary::-webkit-details-marker {display:none}
+  .portfolio-menu summary:focus-visible {outline:2px solid #3dffa2; outline-offset:3px}
+  .menu-chevron {width:7px; height:7px; margin-top:-3px; border-right:1px solid #3dffa2; border-bottom:1px solid #3dffa2; transform:rotate(45deg)}
+  .portfolio-menu[open] .menu-chevron {transform:rotate(225deg); margin-top:3px}
+  .portfolio-menu .menu-panel {position:absolute; right:clamp(12px,3vw,28px); top:100%; z-index:4; width:min(23rem,calc(100% - 24px)); max-height:calc(100vh - 6rem); max-height:calc(100dvh - 6rem); overflow-y:auto; overscroll-behavior:contain; background:#0e1412; border:1px solid #3b4b42; border-radius:4px; box-shadow:0 14px 32px #0008; padding:4px 12px}
+  .menu-panel a {display:flex; align-items:center; min-height:45px; font-size:1rem; line-height:1.3; padding:6px 9px; color:#e6ebe7; text-decoration:none}
+  .menu-panel a+a {border-top:1px solid #28322c}
+  .menu-panel a:hover, .menu-panel a:focus-visible {background:#14251c; color:#3dffa2}
+  .menu-panel a:focus-visible {outline:2px solid #3dffa2; outline-offset:-2px}
+}
+@media (max-width:520px) {
+  #nav nav {gap:8px}
+  #nav #clock {font-size:.67rem; letter-spacing:.02em}
+  #nav #openPalette {min-height:40px; padding:6px 9px}
+  #nav #openPalette kbd {display:none}
+}
+
+@media (max-width:365px) {
+  #nav nav {display:grid; grid-template-columns:1fr auto auto; grid-template-rows:auto auto; column-gap:8px; row-gap:1px}
+  #nav .brand {grid-area:1/1; align-self:end}
+  #nav #clock {grid-area:2/1; align-self:start}
+  #nav #openPalette {grid-area:1/2/3/3}
+  #nav .portfolio-menu {grid-area:1/3/3/4}
+}

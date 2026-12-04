@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" fill="none">
+  <!-- An original plotted limb, upper-atmosphere bands and flight approach. -->
+  <defs>
+    <path id="limb" d="M-140 854C226 515 660 296 1054 235c204-32 368-39 514-22"/>
+    <path id="surface" d="M-140 854C226 515 660 296 1054 235c204-32 368-39 514-22v690H-140Z"/>
+    <clipPath id="earth"><use href="#surface"/></clipPath>
+    <linearGradient id="space" x2=".92" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#050709"/><stop offset=".53" stop-color="#0c1516"/><stop offset="1" stop-color="#192925"/>
+    </linearGradient>
+    <linearGradient id="ground" x1=".42" x2=".65" y2="1">
+      <stop stop-color="#193a31"/><stop offset=".34" stop-color="#162521"/><stop offset=".76" stop-color="#0c1414"/><stop offset="1" stop-color="#080d0f"/>
+    </linearGradient>
+    <linearGradient id="air" x1="0" x2="1">
+      <stop stop-color="#17302a"/><stop offset=".25" stop-color="#587969"/><stop offset=".6" stop-color="#a5f6ce"/>
+      <stop offset=".79" stop-color="#d2ffe9"/><stop offset="1" stop-color="#678b79"/>
+    </linearGradient>
+    <linearGradient id="haze" x1="0" x2="1">
+      <stop stop-color="#3dffa2" stop-opacity=".01"/><stop offset=".73" stop-color="#72ffc1"/>
+      <stop offset="1" stop-color="#51b986" stop-opacity=".15"/>
+    </linearGradient>
+    <linearGradient id="trace" x1="0" x2="1">
+      <stop stop-color="#3dffa2" stop-opacity="0"/><stop offset=".35" stop-color="#63d397" stop-opacity=".45"/>
+      <stop offset=".79" stop-color="#a0ffcc"/><stop offset="1" stop-color="#f0fff4"/>
+    </linearGradient>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 1h1" stroke="#c1e4d4" stroke-opacity=".18"/>
+    </pattern>
+    <pattern id="coarse" width="84" height="62" patternUnits="userSpaceOnUse">
+      <path d="M3 8h1m41 19h.8M17 53h.65m60-44h.65" stroke="#d1eee0" stroke-opacity=".27"/>
+    </pattern>
+    <filter id="atmosphere" x="-15%" y="-20%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <filter id="core-soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+  <path fill="url(#space)" d="M0 0h1440v760H0z"/>
+  <g fill="#c0cfc8" opacity=".48">
+    <circle cx="103" cy="117" r=".85"/><circle cx="251" cy="224" r="1"/><circle cx="314" cy="68" r=".7"/>
+    <circle cx="379" cy="283" r=".85"/><circle cx="506" cy="110" r=".75"/><circle cx="624" cy="81" r="1.05"/>
+    <circle cx="636" cy="203" r=".9"/><circle cx="839" cy="55" r=".8"/><circle cx="859" cy="151" r=".7"/>
+    <circle cx="978" cy="81" r=".8"/><circle cx="1107" cy="132" r=".95"/><circle cx="1251" cy="76" r=".8"/>
+    <circle cx="1365" cy="134" r=".9"/><circle cx="1341" cy="32" r=".65"/>
+  </g>
+  <!-- Haze concentrated at the limb, with the near side remaining charcoal. -->
+  <use href="#limb" stroke="url(#haze)" stroke-width="30" opacity=".56" filter="url(#atmosphere)"/>
+  <use href="#limb" stroke="url(#air)" stroke-width="12" opacity=".30"/>
+  <use href="#surface" fill="url(#ground)"/>
+  <g clip-path="url(#earth)">
+    <use href="#surface" fill="url(#coarse)"/>
+    <g fill="#638571" opacity=".13">
+      <path d="m718 326 83-23 10 4 43-16 31 2 32-11 65-7 20 8-25 9-42 4-15 12-55 9-41 19-24-2-28 12-24-2-46 17-37 7-15-3 41-19z"/>
+      <path d="m989 287 35-12 44-10 26 2 23-7 34 2 40-5 34 6-32 3-22 5-16-2-24 8-34 2-33 9-42-2-25 8-29 4z"/>
+      <path d="m915 385 61-28 19 4 22-14 52-8 29-13 28 1 27-8 57 3 32-9 44 2-24 8-43 1-28 11-42 1-17 11-25 4-24 12-12-1-35 21-23-2-21 12-20-1-31 15-30 3z"/>
+      <path d="m1160 441 26-18 24-2 17-14 39-6 19-12 44-3 38-15 22 4-8 9-41 9-23 15-36 12-21 17-34 8-22 20-13-3z"/>
+    </g>
+    <g stroke="#759181" stroke-width="1.1" stroke-linecap="round" opacity=".19">
+      <path d="M396 579q52-12 96-46t115-52q60-21 95-41t100-42m-288 157q53-23 100-50t99-50"/>
+      <path d="M643 410q47-17 74-28t75-21q42-6 70-19t47-12m-218 90q31-17 66-23t92-35m-216 81q57-12 87-27t76-25"/>
+      <path d="M794 343q68-28 102-32t116-28q57-12 121-15m-276 68q46-9 83-20t99-20m15-22q30-13 88-16t121-11"/>
+      <path d="M928 404q52-28 91-36t99-29q52-19 87-19t118-17m-351 89q40-18 74-23t94-32t106-17m-279 86q66-9 119-35t123-35"/>
+      <path d="M1115 470q27-7 49-26t63-23q53-16 96-47t105-38m-208 102q32-23 67-29t102-49"/>
+      <path d="M892 572q95-43 155-57t112-53m-201 87q50-13 84-23t121-48"/>
+    </g>
+    <g stroke="#547761" stroke-width="1" opacity=".23">
+      <path d="M227 757q346-328 756-442t543-70" stroke-dasharray="3 7"/>
+      <path d="M485 800q345-335 664-436t383-97" stroke-dasharray="2 8"/>
+      <path d="M1039 238q160 64 257 168t130 229" stroke-dasharray="2 9"/>
+      <path d="M1234 215q127 56 212 131" stroke-dasharray="2 9"/>
+    </g>
+    <use href="#surface" fill="url(#hatch)" opacity=".33"/>
+  </g>
+  <use href="#limb" stroke="url(#air)" stroke-width="4.5" opacity=".78" filter="url(#core-soft)"/>
+  <use href="#limb" stroke="url(#air)" stroke-width="1.7"/>
+  <use href="#limb" transform="translate(0,-6)" stroke="url(#air)" stroke-width=".75" opacity=".37"/>
+  <use href="#limb" transform="translate(0,-10)" stroke="url(#air)" stroke-width=".6" opacity=".23"/>
+  <!-- Flight track passes above the atmosphere into acquisition brackets. -->
+  <path d="M83 588C364 462 515 254 707 200s264-67 403-56" stroke="url(#trace)" stroke-width="1.45"/>
+  <path d="M700 200c177-53 269-66 410-56" stroke="url(#trace)" stroke-width="4" opacity=".28" filter="url(#core-soft)"/>
+  <path d="M1117 145q149 14 287 66" stroke="#bfd9cb" opacity=".38" stroke-dasharray="3 8"/>
+  <g transform="translate(1111 144)" stroke="#b7ffda">
+    <circle r="24" stroke-opacity=".43" stroke-dasharray="1 4"/>
+    <path d="M-18-8v-10h10m16 0h10v10m0 16v10H8m-16 0h-10V8" stroke-opacity=".79"/>
+    <path d="M-6 0H6M0-6V6"/><circle r="2.4" fill="#dcffed" stroke="none"/>
+  </g>
+  <g stroke="#6cac88" opacity=".52">
+    <path d="m595 254 3 5m59-29 3 4m77-28 2 5m67-25 2 5m67-20 1 5m76-15 1 5"/>
+    <circle cx="707" cy="200" r="3.3" fill="#102f22"/>
+  </g>
+</svg>

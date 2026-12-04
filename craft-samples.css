@@ -1,0 +1,57 @@
+#pm-craft {
+  --craft-green: #3dffa2;
+  --craft-ink: #e9eeed;
+  --craft-dim: #b8c0cc;
+  --craft-hairline: rgba(225, 242, 235, .17);
+  --craft-mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+  margin-top: clamp(3rem, 7vw, 6rem);
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--craft-hairline);
+  color: var(--craft-ink);
+}
+#pm-craft .craft-header { margin-bottom: 1.3rem; display: flex; flex-wrap: wrap; align-items: baseline; gap: .45rem 2rem }
+#pm-craft h3 { margin: 0; color: var(--craft-ink); font-size: clamp(2.1rem, 5vw, 4rem); line-height: 1.1; letter-spacing: -.04em }
+#pm-craft h3 em { color: var(--craft-green); font-family: "Instrument Serif", Georgia, serif; font-weight: 400 }
+#pm-craft .craft-header p, #pm-craft .craft-sample>p:not(.craft-tag) { margin: 0; color: var(--craft-dim); line-height: 1.5 }
+#pm-craft .craft-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--craft-hairline); border: 1px solid var(--craft-hairline) }
+#pm-craft details { background: #0e1217; border: 0; border-radius: 0; min-width: 0; margin: 0; padding: 0 }
+#pm-craft details[open] { grid-column: 1 / -1 }
+#pm-craft summary { cursor: pointer; display: flex; align-items: center; gap: .85rem; min-height: 5.25rem; padding: 1rem 1.1rem; color: var(--craft-ink); font: inherit; font-weight: 550; list-style: none }
+#pm-craft summary::-webkit-details-marker { display: none }
+#pm-craft summary svg { width: 1.6rem; height: 1.6rem; flex: none; fill: none; stroke: var(--craft-green); stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round }
+#pm-craft summary::after { content: "+"; margin-left: auto; padding-left: .35rem; font: 1.25rem var(--craft-mono); color: var(--craft-green) }
+#pm-craft details[open] summary::after { content: "−" }
+#pm-craft summary:is(:hover,:focus-visible) { background: #16201d }
+#pm-craft summary:focus-visible { outline: 2px solid var(--craft-green); outline-offset: -3px }
+#pm-craft .craft-sample { padding: 0 clamp(1rem, 3vw, 2.25rem) 1.65rem }
+#pm-craft .craft-tag { font: 400 .75rem/1.45 var(--craft-mono); color: var(--craft-green); margin: 0 0 .55rem }
+#pm-craft h4 { color: var(--craft-ink); font-size: 1.3rem; line-height: 1.35; margin: 0 0 1rem; letter-spacing: -.02em }
+#pm-craft table { border-collapse: collapse; width: 100%; table-layout: fixed; font: inherit; font-size: .95rem; line-height: 1.45; color: var(--craft-dim) }
+#pm-craft th, #pm-craft td { vertical-align: top; text-align: left; padding: .6rem .45rem; border-top: 1px solid var(--craft-hairline); overflow-wrap: anywhere; white-space: normal }
+#pm-craft thead th { color: #c2ccc9; font: 500 .75rem/1.4 var(--craft-mono); text-transform: uppercase; letter-spacing: .04em }
+#pm-craft tbody th { color: var(--craft-ink); font-weight: 500 }
+#pm-craft .craft-go { color: var(--craft-green) }
+#pm-craft .craft-watch { color: #ffb020 }
+#pm-craft .craft-alert { color: #ff777b }
+#pm-craft .craft-caption { font: 400 .83rem/1.55 var(--craft-mono); margin: 1rem 0 0; border-top: 1px solid var(--craft-hairline); padding-top: .75rem; color: var(--craft-dim) }
+#pm-craft .craft-caption div { display: grid; grid-template-columns: minmax(12.5rem, 24%) 1fr; gap: .75rem; padding: .23rem 0 }
+#pm-craft .craft-caption dt { color: var(--craft-ink); font-size: .75rem; letter-spacing: .035em }
+#pm-craft dd { margin: 0 }
+#pm-craft .craft-calculations { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin: 1rem 0 }
+#pm-craft .craft-calculations dt { font: .85rem/1.5 var(--craft-mono); color: var(--craft-ink) }
+#pm-craft .craft-calculations strong { color: var(--craft-green); display: block; font-size: 2rem }
+#pm-craft .craft-calculations dd { color: var(--craft-dim); line-height: 1.5 }
+#pm-craft .craft-credentials { font: .8rem/1.6 var(--craft-mono); color: var(--craft-dim); margin: 1.2rem 0 0; max-width: none }
+#pm-craft .craft-credentials span { color: var(--craft-green); padding: 0 .25rem }
+@media (max-width: 780px) {
+  #pm-craft .craft-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
+@media (max-width: 550px) {
+  #pm-craft .craft-grid, #pm-craft .craft-calculations { grid-template-columns: 1fr }
+  #pm-craft summary { min-height: 3.8rem }
+  #pm-craft .craft-caption div { display: block; padding: .4rem 0 }
+  #pm-craft th, #pm-craft td { padding: .6rem .3rem }
+}
+
+#pm-craft, #craft { scroll-margin-top: 7rem }
+#pm-craft .craft-review { padding-bottom: .75rem; font: 400 .8rem/1.5 var(--craft-mono) }
