@@ -1,0 +1,111 @@
+/* Calm, cinematic portfolio: depth on demand, not a dashboard on arrival. */
+:root{--bg:#090b14;--panel:#121525;--ink:#f1f2fb;--sub:#b8bed2;--blue:#719cff;--mint:#a69bff;--accent:#a5a1ff;--line:#262a42}
+body{background:var(--bg);color:var(--ink)}
+#nav{background:#090b14ed;border-color:#ffffff0f}
+#nav nav{max-width:1160px;padding:14px 28px}
+#nav .brand{letter-spacing:.04em;font-size:.92rem}
+#nav .dot{background:#8d93ff!important;box-shadow:0 0 14px #a099ff88!important}
+#nav .navlinks{gap:25px}
+#nav .navlinks a[href="#pm-craft"],#nav .navlinks a[href="#toolkit"],#nav .navlinks a[data-health-link],#clock,.telemetry,#waypoints{display:none!important}
+#nav #openPalette{border:1px solid #30344d;background:#141729;border-radius:9px}
+#nav .menu-panel,#nav .portfolio-menu summary{background:#13182a;border-color:#383c59;color:#f1f2fb}
+#nav .menu-chevron{border-color:#a6a0ff}
+#nav .menu-panel a+a{border-color:#30344a}
+#scrollProgress{background:linear-gradient(90deg,#719cff,#ad86ff)!important;height:2px!important}
+#nav.off{transform:none}
+#top.hero{min-height:clamp(520px,74vh,760px);padding:clamp(56px,8vw,110px) 0 42px;background:#090b14}
+#top.hero::before{background:linear-gradient(90deg,#090b14 5%,#090b14e8 43%,#15184370 82%),linear-gradient(0deg,#090b14,transparent 32%),url("orbital-network.jpg") 55% 42%/cover no-repeat;filter:hue-rotate(47deg)}
+#top.hero::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 78% 26%,#7465d735,transparent 55%),radial-gradient(ellipse at 68% 65%,#2869e833,transparent 48%)}
+#top .matrix-traces{opacity:.12!important;color:#8eb4ff}
+#top .deck-overview{display:block;max-width:780px}
+#top .deck-intro{max-width:720px}
+#top .status{background:#21223a88;color:#c6c5f6;border:1px solid #6663ac66;box-shadow:none;font-weight:500}
+#top .hero-name{font-size:clamp(3.5rem,7.8vw,7.4rem);letter-spacing:-.06em;margin:.3em 0 .2em;color:#f4f5ff;text-shadow:0 2px 50px #6669ff22}
+#top .deck-intro h2{font-size:clamp(2rem,4vw,3.5rem);max-width:25ch;line-height:1.12}
+h2 em,h3 em,#top h2 em{color:#b0a9ff!important;text-shadow:none!important}
+#top .lead{max-width:56ch;color:#c6cce0;margin:20px 0;line-height:1.6}
+#top .focus-control{margin:18px 0}
+.focus-control summary,.case-disclosure summary,.gallery-disclosure>summary,.method-disclosure>summary,.hero-preview>summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:48px;color:#e5e7fa;font-weight:650}
+.focus-control summary::after{content:"+";color:#a7a0ff}
+.focus-control[open] summary::after{content:"−"}
+.focus-control summary{justify-content:flex-start;gap:12px;font-size:.9rem;color:#afb8da}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible{outline:2px solid #a9a0ff;outline-offset:4px}
+#top .rolebar{margin:9px 0 16px}
+#top .rolebar button{border:1px solid #424765;background:#12182b;color:#c7cee5;border-radius:8px;min-height:44px;padding:8px 13px}
+#top .rolebar button[aria-pressed="true"]{color:#eef0ff;background:#35396b;border-color:#8688e2}
+.btn{border-radius:10px!important;min-height:48px;padding:12px 19px!important;background:#171c31!important;border:1px solid #454b70!important}
+.btn.primary{color:#101128!important;background:linear-gradient(110deg,#8ebaff,#b7a5ff)!important;border-color:transparent!important}
+.hero-preview{margin:24px 0 0;max-width:650px;border-top:1px solid #5a63804d;padding-top:8px}
+.hero-preview>summary{justify-content:flex-start;flex-wrap:wrap;gap:3px 12px;font-size:.96rem}
+.hero-preview>summary small{color:#aeb8d2;font-size:.78rem;font-weight:400}
+.hero-preview>summary::after{content:"+";margin-left:auto;color:#b3a6ff}
+.hero-preview[open]>summary::after{content:"−"}
+.hero-preview .deck-console{margin-top:10px}
+.passage-wrap,.trajectory{display:none!important}
+section{padding:clamp(53px,8vw,96px) 0!important;border:0!important;background:transparent!important;scroll-margin-top:90px!important}
+#receipts{padding:38px 0 50px!important;background:linear-gradient(180deg,#15183188,transparent)!important}
+.receipt-grid{gap:12px!important}
+.receipt{background:none!important;border:none!important;border-left:1px solid #3a4163!important;padding:15px 18px!important;box-shadow:none!important}
+.receipt strong{color:#e6e4ff!important;text-shadow:none!important}
+.receipt span{color:#b9c0d5!important}
+.eyebrow{color:#8ca9f2!important;letter-spacing:.13em}
+#flight-record .career-scroller{overflow:auto}
+#flight-record .career-track{gap:12px}
+#flight-record details{background:#111526!important;border-color:#2f354e!important;box-shadow:none!important}
+#flight-record .recent-role-badge{background:#25264a;color:#cac5ff;border-color:#514f83}
+#belief{padding:34px 0!important}
+#belief .manifesto p{font-size:clamp(1.3rem,2.9vw,2.4rem);line-height:1.25;margin:.35em 0;letter-spacing:-.025em}
+#belief .belief-more{margin-top:16px;color:#abb8df} #belief .belief-more summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;font-weight:600} #belief .belief-more summary::after{content:"+";color:#b4a5ff} #belief .belief-more[open] summary::after{content:"−"} #belief .belief-more p{font-size:1.15rem;color:#b8bed2}
+#logList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+#logList .log{position:relative;margin:0!important;border:1px solid #333950!important;border-radius:17px!important;background:linear-gradient(145deg,#1a1e35,#101423 68%)!important;box-shadow:none!important;padding:25px!important;min-width:0}
+#logList .log:has(.case-disclosure[open]){grid-column:1/-1}
+#logList .log h3{font-size:clamp(1.55rem,3vw,2.2rem);line-height:1.17;max-width:25ch;margin:12px 0 15px}
+#logList .mission-patch{opacity:.16!important;color:#a5a5ff!important}
+#logList .lognum{font-size:.72rem;line-height:1.4;letter-spacing:.08em;color:#99a8d6!important;max-width:80%}
+.case-disclosure summary,.gallery-disclosure>summary,.method-disclosure>summary{color:#bfc5ff;border-top:1px solid #3d435e;padding:12px 0;min-height:52px}
+.case-disclosure summary span,.gallery-disclosure>summary span,.method-disclosure>summary span{color:#b4a5ff}
+.case-disclosure[open]>summary span,.gallery-disclosure[open]>summary span,.method-disclosure[open]>summary span{transform:rotate(90deg)}
+.case-expanded{padding-top:8px}
+#interfaces .v2-demo-entry{display:flex;align-items:center;justify-content:space-between;gap:24px;background:linear-gradient(110deg,#212747,#15192d);border:1px solid #3a4265;border-radius:16px;padding:24px;margin:24px 0}
+.v2-demo-entry strong{font-size:1.4rem;color:#eff0ff}
+.v2-demo-entry p{margin:.35rem 0;color:#bac4dc}
+.gallery-disclosure,.method-disclosure{margin:14px 0;border:1px solid #323950;border-radius:13px;padding:4px 18px;background:#121627}
+.gallery-disclosure>summary,.method-disclosure>summary{border:0;padding:10px 3px}
+.gallery-disclosure[open],.method-disclosure[open]{padding-bottom:20px}
+#interfaces .app-shell{margin:8px 0 0!important}
+#operating .method-disclosure h3{margin-top:16px}
+#operating .stack-links{border-color:#373d59;background:#14182a}
+#operating .stack-links a{border-color:#343a53;color:#c2c9dd}
+#operating .stack-links a:hover{background:#242944}
+#operating .stack-category,#operating .stack-links b{color:#b6b2f1}
+#lab .cards{gap:15px}
+#lab .project{border-color:#34374d!important;background:#14182a!important;box-shadow:none!important}
+#contact{background:linear-gradient(140deg,#1b2147,#0b0d17 70%)!important}
+#contact h2{max-width:19ch}
+footer.end{border-color:#2f3349;background:#090b14}
+.appear{transition:opacity .6s ease,transform .6s ease!important}
+@media(max-width:760px){
+ #nav nav{padding:9px 18px!important;display:flex!important}
+ #nav #openPalette{display:none!important}
+ #nav .portfolio-menu summary{min-height:44px}
+ #top.hero{min-height:0;padding:54px 0 30px}
+ #top.hero::before{background-position:70% center;filter:hue-rotate(47deg)}
+ #top .hero-name{font-size:clamp(3.25rem,12vw,5.2rem)}
+ #top .deck-intro h2{font-size:clamp(1.9rem,7.4vw,2.8rem)}
+ #top .status{font-size:.72rem}
+ #top .hero-actions{gap:8px}
+ #top .hero-actions .btn{font-size:.85rem;padding:11px 14px!important}
+ .hero-preview>summary small{width:100%;font-size:.8rem}
+ section{padding:54px 0!important}
+ #logList{grid-template-columns:1fr}
+ #logList .log{padding:20px!important}
+ #interfaces .v2-demo-entry{align-items:flex-start;flex-direction:column;gap:12px;padding:20px}
+ .receipt-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .receipt{padding:10px 12px!important}
+ .gallery-disclosure,.method-disclosure{padding-inline:12px}
+ #flight-record .career-track{display:block!important;min-width:0!important}
+ #flight-record .career-track details{margin-bottom:12px;min-width:0!important}
+ #flight-record .career-track::before,#flight-record::before{display:none!important}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.appear{opacity:1!important;transform:none!important}}
